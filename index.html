@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Registration System</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+	<section class="container">
+		<p><span class="top">Register</span><span class="sub"> Here</span></p>
+		<div class="contents">
+			<form id="contactForm">                    
+                <input type="text" id="name" name="Name" placeholder="Name" required>
+                <br>
+                <input type="text" id="email" name="Email" placeholder="Email" required>
+                <br>
+                <input type="password" id="password" name="Password" placeholder="Password" required>
+                <br>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm Password" required>
+                <br>
+                <button class="btn" type="submit"><p>Register</p></button>
+                <p id="error" style="color: red;  font-size: 1.5rem;"></p>
+                <p id="success" style="color: #4CAF50; font-size: 1.5rem;"></p>
+            </form>
+		</div>
+	</section>
+<script src="script.js"></script>
+</body>
+</html>
