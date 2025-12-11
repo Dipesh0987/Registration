@@ -1,32 +1,7 @@
 [
     {
-        "name": "Dipesh Kishor Chhetri",
-        "email": "chhetridipesh91@gmail.com",
-        "password": "$2y$10$zWRFtp1Qyx6mtJaSklyCTeCLFty\/iQQzqL12H4Jig6mSaWpnZb8o."
-    },
-    {
-        "name": "ram",
-        "email": "ayodhya@gmail.com",
-        "password": "$2y$10$a5okJV8RbJnD5rJiBKekpeH6Q0IJFk03LkmQ\/v3iOsbJyut7jH1Ta"
-    },
-    {
-        "name": "Shiva",
-        "email": "kailash@gmail.com",
-        "password": "$2y$10$cPwwY4HIoMePjIabzFlme.oqtgWnb\/GvrywSVoZgScNGf7KDFNjdS"
-    },
-    {
-        "name": "sushan",
-        "email": "sushan@gmail.com",
-        "password": "$2y$10$9Ld4ZllTDqsB9Juq5tqDT.7gSI0nJmYd0BP1mdRMmDxGjPY5l\/SNC"
-    },
-    {
-        "name": "hwllo",
-        "email": "chhetridipesh291@gmail.com",
-        "password": "$2y$10$ucpGn4br8Hz8\/UD46iXQGOzOXmulXc7.w2q8u4CZYJcOkTflFmuS6"
-    },
-    {
-        "name": "asdfgh",
-        "email": "asdfgh@gmail.b",
-        "password": "$2y$10$U5Z1iSDf1hHXAQLxq7JupOSUqOTlx2tGUAJXiPoOo2JnJ9EELoOpS"
+        "name": "Hari",
+        "email": "Hari@gmail.com",
+        "password": "$2y$10$ZIXcmfjjx6lQsoBYq8nqOuA\/OSjwntf.iDD3C\/RIkey4rE9Ap6nKS"
     }
 ]
